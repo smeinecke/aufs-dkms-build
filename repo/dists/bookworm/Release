@@ -1,17 +1,17 @@
 Codename: bookworm
-Date: Wed, 11 Nov 2026 13:30:59 UTC
+Date: Thu, 03 Dec 2026 04:45:24 UTC
 Architectures: amd64
 Components: main
 Description: smeinecke/aufs-dkms-build
 MD5Sum:
- 5c129a7e07cff210856d608939c6c420 10607 main/binary-amd64/Packages
- f199d075458002187c3b13c2f4e8e73a 3168 main/binary-amd64/Packages.gz
+ cd6f19fa8e78f3a6757527cf009f0222 13574 main/binary-amd64/Packages
+ 1879c58b4496ed34f3fefc6450780a95 3563 main/binary-amd64/Packages.gz
  e49d0349455f04b5b6e7a6887d8ec700 75 main/binary-amd64/Release
 SHA1:
- f5943785d177b3ae5a8461f56f67a0e1ce50283d 10607 main/binary-amd64/Packages
- 9b3259f195401e89f4f57a21f8e25b41dfcf912c 3168 main/binary-amd64/Packages.gz
+ 7056d11a8e58a06655164c1c6f708da249e204ff 13574 main/binary-amd64/Packages
+ 8eb3fcae9078056e99a19e223aa0c2d10cac38cb 3563 main/binary-amd64/Packages.gz
  a337190f5b9df5b3ed2212d7b524c0a58e6a65a0 75 main/binary-amd64/Release
 SHA256:
- d4a373b94838277bf8d15f650f8fb839ce59601b2a7fe7170f8e1bd64b0ced07 10607 main/binary-amd64/Packages
- f06b88154c13689e51e5b2b3b78131595fb0510f96ab715c3d3eba50e733a31a 3168 main/binary-amd64/Packages.gz
+ e4cc234697019a6cb83a9801741d8134abb640a85ad71189a968aab2b711e4dd 13574 main/binary-amd64/Packages
+ 1c5b6c28c64a1612d002af909043c40cb445d2c1d004fc8b3fe994c83b287c04 3563 main/binary-amd64/Packages.gz
  42b6bec9b386ec013fb334e46fe1f1605ca568ed42bad7ce12a3b4b1afed8bbc 75 main/binary-amd64/Release
