@@ -73,7 +73,7 @@ jobs:
           path: packages
       - name: Github pages APT repo
         if: hashFiles('packages/*.deb') != ''
-        uses: smeinecke/apt-repo-action@f7bfcf90edda137bd1c808863ae2bc24cea959df # v2.2.1
+        uses: smeinecke/apt-repo-action@60857551590b3acc6aa239abba63a9a53aa3a602 # v2.3.0
         with:
           github_token: ${{ secrets.GITHUB_TOKEN }}
           repo_supported_arch: amd64
