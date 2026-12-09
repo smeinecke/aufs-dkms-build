@@ -2,33 +2,33 @@
 Hash: SHA512
 
 Codename: trixie
-Date: Wed, 09 Dec 2026 19:29:43 UTC
+Date: Wed, 09 Dec 2026 19:30:02 UTC
 Architectures: amd64
 Components: main
 Description: smeinecke/aufs-dkms-build
 MD5Sum:
- 5f8d499921a7630a943571bab5d66bf8 19393 main/binary-amd64/Packages
- 47207f8c9490ac476ed311b5ce3e0d49 4122 main/binary-amd64/Packages.gz
+ 18ec1bad28c350079463807945402ec8 23776 main/binary-amd64/Packages
+ 76f6fa65c76103e7444479f09479b239 4795 main/binary-amd64/Packages.gz
  e49d0349455f04b5b6e7a6887d8ec700 75 main/binary-amd64/Release
 SHA1:
- 261fc661623195974b68492e34385037c7b22f19 19393 main/binary-amd64/Packages
- 8ff2f56843671b0592ee0d3ec77f25ac1660e5db 4122 main/binary-amd64/Packages.gz
+ 05f37681d4b41f3ca69fa6b90575cf2a4e778459 23776 main/binary-amd64/Packages
+ 26da4f4542f1696065e32db17d64a632cae1602f 4795 main/binary-amd64/Packages.gz
  a337190f5b9df5b3ed2212d7b524c0a58e6a65a0 75 main/binary-amd64/Release
 SHA256:
- 4cde972dc91d94e8d6dfd0af51a9ea5c7ff308688eeb5ab4baaa856d7c37ca7c 19393 main/binary-amd64/Packages
- d864a562fb140419087003de2a9c895d205119ef071a9ebcbe37c6dff87f1ded 4122 main/binary-amd64/Packages.gz
+ d3dad68edcbf215bc86d6733d532b3e8ced3919678fbaf64f27dfb9d7575fb35 23776 main/binary-amd64/Packages
+ 027abb4db70b6c8cda4fca137ddc1a8ea6dc3a6d281442ffd38748a6edb23895 4795 main/binary-amd64/Packages.gz
  42b6bec9b386ec013fb334e46fe1f1605ca568ed42bad7ce12a3b4b1afed8bbc 75 main/binary-amd64/Release
 -----BEGIN PGP SIGNATURE-----
 
-iQGzBAEBCgAdFiEEyMup1u9CuEIy7uZNCIvAZywgqskFAmsZrCcACgkQCIvAZywg
-qskLigv+LSh5ots9opvlHDcBjv+5yab34iMOVbyfyxU80Rdizl1aIr3Btk22qXV7
-UDUsKzGSj0e8kpBJBd9rpgXP6DJJna/oEcItUI+xzL04pp0Kr22nZEuyqSA6tpZD
-nXP6EW7vnvAip4dklQElOxxuthjs30xpIwbi7R4bpXtIqJj2o4sPyuE0Bz+hSKSK
-dL7MWZ7ZhD/8g2INfxh5YKxsIZ8JQcJSLMVBpcwvyYkL1LIeG4Gg/Nc0QA2Mj/3e
-7yas2ujQRzYgej/PY46Fma4I4XHECAZlZPeGbt8x5QrOOn4BGbbFcpLfeV0/qnIJ
-6hYw8D/FuGzYlGeGku3EyF6jQyMqyILe+kX5G+aPHCy24Y7NTDVyymH3PTBQUuSK
-MMtwCZNCot5tM2qs5zr5fAAtwucPx6VHZ+qDE6oKQcb8JY3B+NkqahOsuGtMwPoX
-2qq652c0cni0PWG8CtASttFEhU5ZLHq6QfosZwovYho2iUdcb1qTI0BJC7RdB0Qs
-wpYvubOq
-=s6Gt
+iQGzBAEBCgAdFiEEyMup1u9CuEIy7uZNCIvAZywgqskFAmsZrDoACgkQCIvAZywg
+qskrlAv+LeoIfySAyBDDzxDKmmaecG5UJHnVpjAv2OJyY+w6kUwpbnu7o8MLnYam
+kzW53ED9juNzkv7fUS5iX98nlBKugXPzvWcVtZpZ5JU/79wpvQ+UVNxuZSxEnGuS
+YESUWvlAvS+fcuUMHYpxap96/W+NDWatxw8jiMd30luLI+r3VPBAwnM2kNr7UuRi
+3cH+OZ6anAp0ulT38MTGgnSZ4nT2lNTn1QcXwUB3XiM6dnbjMwoElejVUsNWBlgf
+DlvHW6UUhhLlfFb5xV4Eal26URSXZiCow6G8Lflz3TonWy/+2Wt8ZSCRrNEb758S
+zvKI0myjOTfGv85UWqv84uILy4T7pUacU+Z/z3pjREzvb0+PqIDKZ8e4iPMUfxya
+X2NLhVcl+N3faIqg1ike0N5HAPXLW+U21kyUJvvREaeAW/bGCpDzaI8LyOjzp7k6
+rRoAAa2LJFmDxuH+7AmKztahwRHTI7CtrKfT2S3lq+cU1jugtAaiaauy5a0XFFGI
+GCPgWfW/
+=fLV+
 -----END PGP SIGNATURE-----
