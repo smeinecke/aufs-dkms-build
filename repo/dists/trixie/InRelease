@@ -2,7 +2,7 @@
 Hash: SHA512
 
 Codename: trixie
-Date: Wed, 09 Dec 2026 19:30:02 UTC
+Date: Wed, 16 Dec 2026 16:39:01 UTC
 Architectures: amd64
 Components: main
 Description: smeinecke/aufs-dkms-build
@@ -20,15 +20,15 @@ SHA256:
  42b6bec9b386ec013fb334e46fe1f1605ca568ed42bad7ce12a3b4b1afed8bbc 75 main/binary-amd64/Release
 -----BEGIN PGP SIGNATURE-----
 
-iQGzBAEBCgAdFiEEyMup1u9CuEIy7uZNCIvAZywgqskFAmsZrDoACgkQCIvAZywg
-qskrlAv+LeoIfySAyBDDzxDKmmaecG5UJHnVpjAv2OJyY+w6kUwpbnu7o8MLnYam
-kzW53ED9juNzkv7fUS5iX98nlBKugXPzvWcVtZpZ5JU/79wpvQ+UVNxuZSxEnGuS
-YESUWvlAvS+fcuUMHYpxap96/W+NDWatxw8jiMd30luLI+r3VPBAwnM2kNr7UuRi
-3cH+OZ6anAp0ulT38MTGgnSZ4nT2lNTn1QcXwUB3XiM6dnbjMwoElejVUsNWBlgf
-DlvHW6UUhhLlfFb5xV4Eal26URSXZiCow6G8Lflz3TonWy/+2Wt8ZSCRrNEb758S
-zvKI0myjOTfGv85UWqv84uILy4T7pUacU+Z/z3pjREzvb0+PqIDKZ8e4iPMUfxya
-X2NLhVcl+N3faIqg1ike0N5HAPXLW+U21kyUJvvREaeAW/bGCpDzaI8LyOjzp7k6
-rRoAAa2LJFmDxuH+7AmKztahwRHTI7CtrKfT2S3lq+cU1jugtAaiaauy5a0XFFGI
-GCPgWfW/
-=fLV+
+iQGzBAEBCgAdFiEEyMup1u9CuEIy7uZNCIvAZywgqskFAmsivqUACgkQCIvAZywg
+qskZiAv/T2+NfEwGbW4YdMpatpfcvkWDIMg7k7QxSXRDu4glGabJv3vG3QHO89PI
+UKpkpe4wY5x3Lq9fQFS+ekq8Q//Hh1WXxl9mEFHxRKxCpsAQXJVgdhKtxvX9gOaE
+N3g0OdJBw4asC0T+xGjlSBCrm3N+Ptxb9/LfvS7B88zlgmLB6CWgy4um20w/h51y
+0KL0UMQxyXIwZy81+rFIGDCgOm1y8SPvki4jNHV3U1xHY7NZ4hWc9AKNHym8z/ob
+UnGA8jv+cGHTBv1FY75mzBgVcX7nw9VdWrPM9oHckZNR0Dnq9rr1AxiK8FhElYjK
+nrS0s73Xcxq00GL78jh8NzSx2GH/EKD+gJ5ty5u6XTuicvnObFYalK9EoWKasb/O
+wlBzu5PL3OF5+enUHsbIS5sBagrhl3/JTWyfbbqbaWRxGo983YciXR69v/DioVQS
+FnhAYPvIIRhf9v1us77iVYHngzj1w/HDyU05nmwnETlybZh1RhKXZROvp4KkFdR7
+40jaH2Dw
+=NP0F
 -----END PGP SIGNATURE-----
