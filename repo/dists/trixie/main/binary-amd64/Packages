@@ -265,22 +265,70 @@ Description: Common header files for Linux 6.12.121+deb13.1
  linux-headers-6.12.121+deb13.1-(flavour) package, matching the flavour of
  the kernel you intend the build for.
 
+Package: linux-headers-6.12.122+deb13.1-aufs-amd64
+Source: linux
+Version: 6.12.122-1+aufs1
+Architecture: amd64
+Maintainer: Debian Kernel Team <debian-kernel@lists.debian.org>
+Installed-Size: 10491
+Depends: linux-base (>= 4.12~), linux-headers-6.12.122+deb13.1-common (= 6.12.122-1+aufs1), linux-image-6.12.122+deb13.1-aufs-amd64 (= 6.12.122-1+aufs1) | linux-image-6.12.122+deb13.1-aufs-amd64-unsigned (= 6.12.122-1+aufs1), linux-kbuild-6.12.122+deb13.1, gcc-14
+Homepage: https://www.kernel.org/
+Priority: optional
+Section: kernel
+Filename: pool/main/l/linux/linux-headers-6.12.122+deb13.1-aufs-amd64_6.12.122-1+aufs1_amd64.deb
+Size: 3392328
+SHA256: d992c192a162f8b2606dab10b21871ec24e374340eeaace62992526c6b46084c
+SHA1: d765a2ae1aa51d63f221c9d627629551da7f65de
+MD5sum: 2e6879b1ada3d0341e18b37b42c02867
+Description: Header files for Linux 6.12.122+deb13.1-aufs-amd64
+ This package provides the architecture-specific kernel header files for
+ Linux kernel 6.12.122+deb13.1-aufs-amd64, generally used for building
+ out-of-tree kernel modules.  These files are going to be installed into
+ /usr/src/linux-headers-6.12.122+deb13.1-aufs-amd64, and can be used for
+ building modules that load into the kernel provided by the
+ linux-image-6.12.122+deb13.1-aufs-amd64 package.
+
+Package: linux-headers-6.12.122+deb13.1-common
+Source: linux
+Version: 6.12.122-1+aufs1
+Architecture: all
+Maintainer: Debian Kernel Team <debian-kernel@lists.debian.org>
+Installed-Size: 61765
+Multi-Arch: foreign
+Homepage: https://www.kernel.org/
+Priority: optional
+Section: kernel
+Filename: pool/main/l/linux/linux-headers-6.12.122+deb13.1-common_6.12.122-1+aufs1_all.deb
+Size: 11519856
+SHA256: 25094360a3cf23f51de9703b12d6e63d5038b030a09d955831e5ffecfcd6f63b
+SHA1: b68c91ca56b0ee493361ed6e3943493fe6b67d8c
+MD5sum: e7057e2efca0cc1bbc0a27e7c6fd4004
+Description: Common header files for Linux 6.12.122+deb13.1
+ This package provides the common kernel header files for Linux kernel
+ version 6.12.122+deb13.1, generally used for building out-of-tree kernel
+ modules.  These files are going to be installed into
+ /usr/src/linux-headers-6.12.122+deb13.1-common.
+ .
+ To obtain a complete set of headers you also need to install the
+ linux-headers-6.12.122+deb13.1-(flavour) package, matching the flavour of
+ the kernel you intend the build for.
+
 Package: linux-headers-aufs-amd64
 Source: linux
-Version: 6.12.121-1+aufs1
+Version: 6.12.122-1+aufs1
 Architecture: amd64
 Maintainer: Debian Kernel Team <debian-kernel@lists.debian.org>
 Installed-Size: 10
-Depends: linux-headers-6.12.121+deb13.1-aufs-amd64 (= 6.12.121-1+aufs1)
+Depends: linux-headers-6.12.122+deb13.1-aufs-amd64 (= 6.12.122-1+aufs1)
 Provides: linux-headers-generic
 Homepage: https://www.kernel.org/
 Priority: optional
 Section: kernel
-Filename: pool/main/l/linux/linux-headers-aufs-amd64_6.12.121-1+aufs1_amd64.deb
-Size: 1180
-SHA256: c1e3877e09f190dd62c677452e951c908b79551e3dd132022d9d078dd4d9d163
-SHA1: c49d9abf513d6c84372e30e0cb33363a5437bcfa
-MD5sum: 9f26d724608dfab9f5e2863ebf649571
+Filename: pool/main/l/linux/linux-headers-aufs-amd64_6.12.122-1+aufs1_amd64.deb
+Size: 1184
+SHA256: 4dd1ddd2688ace76723e351ed1b0c92187a1481c8eb836b95e71a96a3ef1ada5
+SHA1: 5ad8419a3ac6bb4475d8f87318a8f3e7014350b9
+MD5sum: 033033b5e061d6264e3f6e368698049e
 Description: Header files for Linux aufs-amd64 configuration (meta-package)
  This package depends on the architecture-specific header files for the
  latest Linux kernel aufs-amd64 configuration.
@@ -474,4 +522,42 @@ SHA1: 7e7bd55364ff8dfd72a7d2dbf875f2ac43e780f9
 MD5sum: 1e851b54a7646bd3093713ba24522e3f
 Description: debug symbols for linux-kbuild-6.12.121+deb13.1
 Build-Ids: 13bb114b25d7840c712c4cc5d7eb22a80dc8565d 14f148f44608109daaf281c1283161f5bac85a85 34e724e77f2b890dd8151bf8967bc7420363f606 58db9b46ce91664c97ad5c51ab1f21b37f0fbd5f 65c9ad728d20a45789775ff0f19b0ee0d58a02e7 8a4d54b7a07ccc3aaaf4efc9f9a7e96e2ca24291 8da0cc30fa57e75161f393586ff1290f0fd85a31 a477c1142b7058f07a508d5f020c7bfe17263c49 a9e4a6f13306c7714c706fd5aa3a2da858386d00 bd333b77a2b37fa45b21a615e5130b639c1edeef bd734c7c9e8c13a7e271f2a24c510409a96151cd c33c0b593a6f8f5506cd04306e2a44ecef3184a7 d82a100c847d9cc8a6f44ff8d5c0b7d05c3f97e1 ef3b97bbf16a2396bd02417a23bb449307cf2dbe fc98ea831a11115cee84540c4572e3e0cf2a884f
+
+Package: linux-kbuild-6.12.122+deb13.1
+Source: linux
+Version: 6.12.122-1+aufs1
+Architecture: amd64
+Maintainer: Debian Kernel Team <debian-kernel@lists.debian.org>
+Installed-Size: 3359
+Depends: libc6 (>= 2.38), libelf1t64 (>= 0.144), libssl3t64 (>= 3.0.0), zlib1g (>= 1:1.2.3.4), pahole
+Multi-Arch: foreign
+Homepage: https://www.kernel.org/
+Priority: optional
+Section: kernel
+Filename: pool/main/l/linux/linux-kbuild-6.12.122+deb13.1_6.12.122-1+aufs1_amd64.deb
+Size: 2066036
+SHA256: f6c7769328a0e9504fbfcd8e59c001aabb93bdb5210da89265d8c8250c32f8d8
+SHA1: 1e4b9ab6688f559bcd61f76e39c2bfc682c16ffc
+MD5sum: 77b036e95133dd138d78235925030400
+Description: Kbuild infrastructure for Linux 6.12.122+deb13.1
+ This package provides the kbuild infrastructure for the headers packages
+ for Linux kernel version 6.12.
+
+Package: linux-kbuild-6.12.122+deb13.1-dbgsym
+Source: linux
+Version: 6.12.122-1+aufs1
+Auto-Built-Package: debug-symbols
+Architecture: amd64
+Maintainer: Debian Kernel Team <debian-kernel@lists.debian.org>
+Installed-Size: 2418
+Depends: linux-kbuild-6.12.122+deb13.1 (= 6.12.122-1+aufs1)
+Priority: optional
+Section: debug
+Filename: pool/main/l/linux/linux-kbuild-6.12.122+deb13.1-dbgsym_6.12.122-1+aufs1_amd64.deb
+Size: 1926808
+SHA256: b9a784253d3ddff6d1cf16ae863c4345101d6354b7afc9077873e2b4de18d582
+SHA1: 388da3dfd5d65ab0cb91185d9e14b273570475f4
+MD5sum: 0d667f3c8043d72e6c15640ed0c5bb2b
+Description: debug symbols for linux-kbuild-6.12.122+deb13.1
+Build-Ids: 13bb114b25d7840c712c4cc5d7eb22a80dc8565d 14f148f44608109daaf281c1283161f5bac85a85 34e724e77f2b890dd8151bf8967bc7420363f606 58db9b46ce91664c97ad5c51ab1f21b37f0fbd5f 5b75e70eb847a860803c57b1895e1dcc50281555 65c9ad728d20a45789775ff0f19b0ee0d58a02e7 8da0cc30fa57e75161f393586ff1290f0fd85a31 a477c1142b7058f07a508d5f020c7bfe17263c49 a9e4a6f13306c7714c706fd5aa3a2da858386d00 bd333b77a2b37fa45b21a615e5130b639c1edeef bd734c7c9e8c13a7e271f2a24c510409a96151cd c33c0b593a6f8f5506cd04306e2a44ecef3184a7 d82a100c847d9cc8a6f44ff8d5c0b7d05c3f97e1 ef3b97bbf16a2396bd02417a23bb449307cf2dbe fc98ea831a11115cee84540c4572e3e0cf2a884f
 

@@ -1,17 +1,17 @@
 Codename: trixie
-Date: Wed, 16 Dec 2026 16:39:01 UTC
+Date: Wed, 23 Dec 2026 13:00:13 UTC
 Architectures: amd64
 Components: main
 Description: smeinecke/aufs-dkms-build
 MD5Sum:
- 18ec1bad28c350079463807945402ec8 23776 main/binary-amd64/Packages
- 76f6fa65c76103e7444479f09479b239 4795 main/binary-amd64/Packages.gz
+ 73954bbe624ca9377f420e87dedb00b3 28159 main/binary-amd64/Packages
+ 406c16164121bd34594137c60aae2db8 5379 main/binary-amd64/Packages.gz
  e49d0349455f04b5b6e7a6887d8ec700 75 main/binary-amd64/Release
 SHA1:
- 05f37681d4b41f3ca69fa6b90575cf2a4e778459 23776 main/binary-amd64/Packages
- 26da4f4542f1696065e32db17d64a632cae1602f 4795 main/binary-amd64/Packages.gz
+ c609a5f66ab0fd543873454c9cf9b08affff8fc1 28159 main/binary-amd64/Packages
+ a201712670f0c1c1d66fee3b3224d7f0db43d927 5379 main/binary-amd64/Packages.gz
  a337190f5b9df5b3ed2212d7b524c0a58e6a65a0 75 main/binary-amd64/Release
 SHA256:
- d3dad68edcbf215bc86d6733d532b3e8ced3919678fbaf64f27dfb9d7575fb35 23776 main/binary-amd64/Packages
- 027abb4db70b6c8cda4fca137ddc1a8ea6dc3a6d281442ffd38748a6edb23895 4795 main/binary-amd64/Packages.gz
+ e9fd0759410057e02a4ea293de8d6c734bd338d4bfe6e4d799920c4162577ebe 28159 main/binary-amd64/Packages
+ e9967a1797caa9143063782da5a631535ca55ebe644e6afab88fa23a00a65c30 5379 main/binary-amd64/Packages.gz
  42b6bec9b386ec013fb334e46fe1f1605ca568ed42bad7ce12a3b4b1afed8bbc 75 main/binary-amd64/Release

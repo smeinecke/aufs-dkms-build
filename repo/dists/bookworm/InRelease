@@ -2,7 +2,7 @@
 Hash: SHA512
 
 Codename: bookworm
-Date: Wed, 16 Dec 2026 16:39:01 UTC
+Date: Wed, 23 Dec 2026 13:00:13 UTC
 Architectures: amd64
 Components: main
 Description: smeinecke/aufs-dkms-build
@@ -20,15 +20,15 @@ SHA256:
  42b6bec9b386ec013fb334e46fe1f1605ca568ed42bad7ce12a3b4b1afed8bbc 75 main/binary-amd64/Release
 -----BEGIN PGP SIGNATURE-----
 
-iQGzBAEBCgAdFiEEyMup1u9CuEIy7uZNCIvAZywgqskFAmsivqUACgkQCIvAZywg
-qskgHwv7B7yT0dbxlLMKDXayxM/iShVf4TVxcDW3rl2tqY8EB2XOGud7oYHHKyHT
-Voqox4h/1NGWdCQCrM8Ohp5KPS79cH3isdOj+TkgVLfFylWVcrpwqNrf1sZT6iFg
-pvwb3UCgMgZTIQxwOxGJrmJIyrx3jCWSEZ1pm9etVvTojVXLrdvUd3weC5AbM5IU
-Qve50y/Bl+iV2ANVhOfT+0fDifHYOM3nY6ZwLDI4Im5To7ck9oDuBIwTYo0kKDGj
-qhTA+slx+o2Qo2r+lLXQ61Da7QHmh/myXbTzuhgIMtaAawLtr1HvjNj6ZTa/vlmz
-Reklj+v9CKveXM3hjO1uBNnKpjDY5tC6648kOWLPaL2H1LNtB+bsfWqtNK0Lq5+F
-AzKrN55A3CHUfwVei0RO8pxW3uUi7VolSrwy3vmM+roJc+yDFFUCp+jrD/P4gBWm
-VOeHrEzbyOul8tjIzgfAy2NyaxbH5c8OhcMdOZUntESn6BTBjpMkSzCdeZXzVml5
-z+NMLiPN
-=Ok3j
+iQGzBAEBCgAdFiEEyMup1u9CuEIy7uZNCIvAZywgqskFAmsrxd0ACgkQCIvAZywg
+qsleZAv+IV1DYS5v5JuiPNqg/4zKZYzZbgu40fqMocLUjEAAlu1CPVPbCa6OSkf+
+4Nkk6RIGqWWrWuG95IZeztXaaiE8l/Va6R46hIgvdwDV8BT75M4hAl5HnfAd2jY9
+1O1HQAZwtnxGViIf5S9xSQyxkoc6vdEx5wECWi/KfZE69zYCbVJR+UMG4AXdFTvK
+tBahgDfNshQCT6+MsxNhURx09KLyPA1OABwZ3DkIHCD31/qpu9la2pheCL4Qxrz6
+cfxXmJuzAbB+MCEDrBTFPDifRzK+xn/oQL4dQUYuXvckVv4Fwij+Sb01hdJvOOPF
+pFztIygWXO3ayfSzD9cIsarJ5w1unGKZzWzukB9IWbWw7E8WFdhoL9lcU2zFTnEo
+usVmXSwhTdCqGdfuTLXagXxiqBiZQXDZZEsy6KyKbdOcUUN0pgEHZCYh2gdnX7kO
+Y3kCTfoO4GQz7kbm9tRdlORLqTVMqX/JFGb4QwNXCPURGv66z1C77vQ/qPyfsmki
+BnGhQP/e
+=NQNT
 -----END PGP SIGNATURE-----

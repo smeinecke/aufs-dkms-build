@@ -2,7 +2,7 @@
 Hash: SHA512
 
 Codename: bullseye
-Date: Wed, 16 Dec 2026 16:39:01 UTC
+Date: Wed, 23 Dec 2026 13:00:13 UTC
 Architectures: amd64
 Components: main
 Description: smeinecke/aufs-dkms-build
@@ -20,15 +20,15 @@ SHA256:
  42b6bec9b386ec013fb334e46fe1f1605ca568ed42bad7ce12a3b4b1afed8bbc 75 main/binary-amd64/Release
 -----BEGIN PGP SIGNATURE-----
 
-iQGzBAEBCgAdFiEEyMup1u9CuEIy7uZNCIvAZywgqskFAmsivqUACgkQCIvAZywg
-qsmoQQwApgQWVVSPKguqFE0ibV5OmPFZcUyymGbg237CSOHYEUVvsWQBcmEDzv3p
-ti57To79TY4Dr8PLMrPBNBaqVpAUHYNNCI5W+oernpuyqZHi2Voi8k0JTXKA3AEe
-yErHnGZRxgQvub33Qkb2dwZxzlwvjDA+RFJs0QpWZogun1vFpJH/HdHUg3nXrnD+
-SsZqAC+JQGzV7L4Y76l9SI38KaXCi08dtlCFPA8U1mnlHSqs6uZnH0TxTeHTIimK
-A9WmCZB1jTbdJ+776iGQtdC3wLzERqvyhcjb2I8J246iKzHIktkeNZBTB8tfTSGV
-TwM7wO7Zcrm7/WKUN8vHLrZXXyYdpQH+pgBQ8eDGxmB/wSGNDvcI23qAnMjh1RGH
-xVhv4kpsbaV1a4E0FwVGhIrZkoKYU0/4MTjeXyeauEiFpUCykf/WKloOEv1AJS58
-ebQmCeoCiZAJgF2/bcbIyheo3OpmJKTo6TYZsWpwpEs/bklM44XRwjj20otaj0O1
-4f96mn5z
-=QF00
+iQGzBAEBCgAdFiEEyMup1u9CuEIy7uZNCIvAZywgqskFAmsrxd0ACgkQCIvAZywg
+qskStAv/SZfahYZ8nWi27zqlNzR1u5f1a67ZzMbUL7VUtxQbKUWYZHsssXl2r+Jp
+FyovOuHM2gGVr1L7unJxU2yinRx++kMthd9rsbKdzNUTWSNIlYSs/cfDxKktLO6m
+5oNAbuZeqzPSQHSevRbPrT82k26DxMEm6mrE1x2UlJajAgzpHeh2gsJc3Cv8mqQh
+LNOgp0FK+bOUT8oDem3dKuqo67mFZgsQB8R9mW2d6qGUuF/C2uqlRCwUrRpVwkXw
+tNBWpTLe0ZDfdVPGPVwMBf/nIhvg5muFqaX8KaglPfZpLyf2OBAgwDkVc224H1kW
+23CqbAwqv2jcysW5K4GlIOqOk2hWmvUbxfI3nFNDWLN2cOVfmBLjix5t+/fnq9U3
+KmUqtFwUViXzY0EMzUPXpz0tkbC/KYfeoU21Jc9ex1mIlMXsGaLggM8T/wUT9+97
+Z0HE+sEHyNuegoBiwnn7Jcxmq+Sfr/fJfRyGfxKiMiZOmTauWrlObWuSLUkIWQtN
+0vFAWEYC
+=OdwC
 -----END PGP SIGNATURE-----
