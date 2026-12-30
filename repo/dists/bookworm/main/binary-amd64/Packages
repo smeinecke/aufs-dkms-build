@@ -250,22 +250,67 @@ Description: Common header files for Linux 6.1.0-60
  linux-headers-6.1.0-60-(flavour) package, matching the flavour of the
  kernel you intend the build for.
 
-Package: linux-headers-aufs-amd64
+Package: linux-headers-6.1.0-61-aufs-amd64
 Source: linux
-Version: 6.1.195-1+aufs1
+Version: 6.1.196-1+aufs1
 Architecture: amd64
 Maintainer: Debian Kernel Team <debian-kernel@lists.debian.org>
-Installed-Size: 1386
-Depends: linux-headers-6.1.0-60-aufs-amd64 (= 6.1.195-1+aufs1)
+Installed-Size: 4256
+Depends: linux-headers-6.1.0-61-common (= 6.1.196-1+aufs1), linux-kbuild-6.1 (>= 6.1.196-1+aufs1), linux-compiler-gcc-12-x86
+Homepage: https://www.kernel.org/
+Priority: optional
+Section: kernel
+Filename: pool/main/l/linux/linux-headers-6.1.0-61-aufs-amd64_6.1.196-1+aufs1_amd64.deb
+Size: 1957276
+SHA256: 6b1d669bc70dc4213a55f0ef6b556174aee2c7369e34f393d41bc9e48229fc7a
+SHA1: bb262d760722d4a97b5896f04ada7f4ac5e6b375
+MD5sum: 8ab70f048154849ef8f9cbcdc076558a
+Description: Header files for Linux 6.1.0-61-aufs-amd64
+ This package provides the architecture-specific kernel header files for
+ Linux kernel 6.1.0-61-aufs-amd64, generally used for building out-of-tree
+ kernel modules.  These files are going to be installed into
+ /usr/src/linux-headers-6.1.0-61-aufs-amd64, and can be used for building
+ modules that load into the kernel provided by the
+ linux-image-6.1.0-61-aufs-amd64 package.
+
+Package: linux-headers-6.1.0-61-common
+Source: linux
+Version: 6.1.196-1+aufs1
+Architecture: all
+Maintainer: Debian Kernel Team <debian-kernel@lists.debian.org>
+Installed-Size: 57342
+Multi-Arch: foreign
+Homepage: https://www.kernel.org/
+Priority: optional
+Section: kernel
+Filename: pool/main/l/linux/linux-headers-6.1.0-61-common_6.1.196-1+aufs1_all.deb
+Size: 10659788
+SHA256: 1691e3c9be4ca1889006e4296222b5f2ce6c205aaa8bbd85ae079a4690460226
+SHA1: 5c070f22d1f3270607c31ad3986a5503ec9ce650
+MD5sum: c3cb5102ca9fdac0a1c365a18e75d15a
+Description: Common header files for Linux 6.1.0-61
+ This package provides the common kernel header files for Linux kernel
+ version 6.1.0-61, generally used for building out-of-tree kernel modules.
+ To obtain a complete set of headers you also need to install the
+ linux-headers-6.1.0-61-(flavour) package, matching the flavour of the
+ kernel you intend the build for.
+
+Package: linux-headers-aufs-amd64
+Source: linux
+Version: 6.1.196-1+aufs1
+Architecture: amd64
+Maintainer: Debian Kernel Team <debian-kernel@lists.debian.org>
+Installed-Size: 1400
+Depends: linux-headers-6.1.0-61-aufs-amd64 (= 6.1.196-1+aufs1)
 Provides: linux-headers-generic
 Homepage: https://www.kernel.org/
 Priority: optional
 Section: kernel
-Filename: pool/main/l/linux/linux-headers-aufs-amd64_6.1.195-1+aufs1_amd64.deb
-Size: 1410976
-SHA256: 16765a669883ebd09a9d407a38cc306fac90bbabe4853be6bd121b78a810d722
-SHA1: d2a8b2f2de7c6741e9b501aff8d8fbc2fa15738d
-MD5sum: 6af17d4e814b118e50a71d0436a83ebd
+Filename: pool/main/l/linux/linux-headers-aufs-amd64_6.1.196-1+aufs1_amd64.deb
+Size: 1424868
+SHA256: 72450fc7627a55b5f1a523707640c64a67421278694c1386b567451745942261
+SHA1: 595a644bf4ae0d468c1a671e0b71c8247f2236e1
+MD5sum: e9da323bf2258086438d104cb62e47d4
 Description: Header files for Linux aufs-amd64 configuration (meta-package)
  This package depends on the architecture-specific header files for the
  latest Linux kernel aufs-amd64 configuration.
@@ -380,61 +425,83 @@ Description: Linux 6.1 for 64-bit PCs (aufs)
  The Linux kernel 6.1 and modules for use on PCs with AMD64, Intel 64 or
  VIA Nano processors, aufs enabled.
 
-Package: linux-image-aufs-amd64
+Package: linux-image-6.1.0-61-aufs-amd64
 Source: linux
-Version: 6.1.195-1+aufs1
+Version: 6.1.196-1+aufs1
 Architecture: amd64
 Maintainer: Debian Kernel Team <debian-kernel@lists.debian.org>
-Installed-Size: 1389
-Depends: linux-image-6.1.0-60-aufs-amd64 (= 6.1.195-1+aufs1)
-Provides: linux-image-generic, linux-latest-modules-6.1.0-60-aufs-amd64, virtualbox-guest-modules, wireguard-modules (= 1.0.0)
+Installed-Size: 401377
+Depends: kmod, linux-base (>= 4.3~), initramfs-tools (>= 0.120+deb8u2) | linux-initramfs-tool
+Recommends: firmware-linux-free, apparmor
+Suggests: linux-doc-6.1, debian-kernel-handbook, grub-pc | grub-efi-amd64 | extlinux
+Breaks: fwupdate (<< 12-7), initramfs-tools (<< 0.120+deb8u2), wireless-regdb (<< 2019.06.03-1~)
 Homepage: https://www.kernel.org/
 Priority: optional
 Section: kernel
-Filename: pool/main/l/linux/linux-image-aufs-amd64_6.1.195-1+aufs1_amd64.deb
-Size: 1411316
-SHA256: d53106a5ad4f51cd74f2ec11caf73d6c60567c4198a95521f8a7de2be169a13d
-SHA1: 8f4e4c29baee17a33c15158f314771afc74b48d9
-MD5sum: 364aa9a8a75a2d8f9c8af68293f00982
+Filename: pool/main/l/linux/linux-image-6.1.0-61-aufs-amd64_6.1.196-1+aufs1_amd64.deb
+Size: 70741512
+SHA256: cd6c307c0bc0a2c2f30a217d1110081979d8a0033a3c6db5e25358e729b5a7dc
+SHA1: 0a2890ce2afb54ef29e132afb1bf60a0ed63cebf
+MD5sum: f05f3dc407ca98793d21b88c7546196d
+Description: Linux 6.1 for 64-bit PCs (aufs)
+ The Linux kernel 6.1 and modules for use on PCs with AMD64, Intel 64 or
+ VIA Nano processors, aufs enabled.
+
+Package: linux-image-aufs-amd64
+Source: linux
+Version: 6.1.196-1+aufs1
+Architecture: amd64
+Maintainer: Debian Kernel Team <debian-kernel@lists.debian.org>
+Installed-Size: 1403
+Depends: linux-image-6.1.0-61-aufs-amd64 (= 6.1.196-1+aufs1)
+Provides: linux-image-generic, linux-latest-modules-6.1.0-61-aufs-amd64, virtualbox-guest-modules, wireguard-modules (= 1.0.0)
+Homepage: https://www.kernel.org/
+Priority: optional
+Section: kernel
+Filename: pool/main/l/linux/linux-image-aufs-amd64_6.1.196-1+aufs1_amd64.deb
+Size: 1425172
+SHA256: 9a851cb14a250b55ec6549f4fb42bb38180adb339a66d959d8668f772ffe94ba
+SHA1: b7ba2e69dfd41ffe289dfc6d266cb28ac369f712
+MD5sum: d3a6692dd86cd8717a67bc7eb89413e2
 Description: Linux for 64-bit PCs (aufs) (meta-package)
  This package depends on the latest Linux kernel and modules for use on PCs
  with AMD64, Intel 64 or VIA Nano processors, aufs enabled.
 
 Package: linux-kbuild-6.1
 Source: linux
-Version: 6.1.195-1+aufs1
+Version: 6.1.196-1+aufs1
 Architecture: amd64
 Maintainer: Debian Kernel Team <debian-kernel@lists.debian.org>
-Installed-Size: 2486
+Installed-Size: 2500
 Depends: libc6 (>= 2.34), libelf1 (>= 0.142), libssl3 (>= 3.0.0)
 Multi-Arch: foreign
 Homepage: https://www.kernel.org/
 Priority: optional
 Section: kernel
-Filename: pool/main/l/linux/linux-kbuild-6.1_6.1.195-1+aufs1_amd64.deb
-Size: 1669912
-SHA256: 442b3c5d2de9b749e8e8e1d9e78290336f7f5d7a246f88d6ffb869a7368186c2
-SHA1: c5892249dc7bcd2981b76421b14296d22c470e0b
-MD5sum: 88feaf2776edbbeb4c7f40ac7c759fd9
+Filename: pool/main/l/linux/linux-kbuild-6.1_6.1.196-1+aufs1_amd64.deb
+Size: 1683976
+SHA256: 120090571fca77301e950010cfd3ece8797f3e40640b6852cc42a542c4cde6ba
+SHA1: 2d22b00337a236afd2b7e592223f6faacaf45076
+MD5sum: 4b184df6905d6849597ae89c29e243f9
 Description: Kbuild infrastructure for Linux 6.1
  This package provides the kbuild infrastructure for the headers packages
  for Linux kernel version 6.1.
 
 Package: linux-kbuild-6.1-dbgsym
 Source: linux
-Version: 6.1.195-1+aufs1
+Version: 6.1.196-1+aufs1
 Auto-Built-Package: debug-symbols
 Architecture: amd64
 Maintainer: Debian Kernel Team <debian-kernel@lists.debian.org>
 Installed-Size: 1173
-Depends: linux-kbuild-6.1 (= 6.1.195-1+aufs1)
+Depends: linux-kbuild-6.1 (= 6.1.196-1+aufs1)
 Priority: optional
 Section: debug
-Filename: pool/main/l/linux/linux-kbuild-6.1-dbgsym_6.1.195-1+aufs1_amd64.deb
-Size: 1031732
-SHA256: b19b335eb1b5f2ef93c6d8cea6317af07a90259554c6530e6fa23236dbef0dce
-SHA1: 8c0a5d62e77629348ceeeae7654cefb7b6e82369
-MD5sum: d1f2ec3247a31c978d9256350bdf38b2
+Filename: pool/main/l/linux/linux-kbuild-6.1-dbgsym_6.1.196-1+aufs1_amd64.deb
+Size: 1032100
+SHA256: f410f0a3b8c274426f16becffe082af6edd10dca8c02e6d22c5809056300f608
+SHA1: f700c04819861ee0cea6217448771a10ad04d0d9
+MD5sum: db125b10402495b806d1a24098fbdd38
 Description: debug symbols for linux-kbuild-6.1
-Build-Ids: 0c2f1ba265595d7d6875ebd49e397db569b2779d 185b9b579482a3fcbd73061ccff9527bd12205ce 1a010f5cdd24dfcbd4b599f79a46fb75d452eb36 23e82ea2cbf8cec5e2f85409e795a7affd4c4458 4db742e96a38e96377c0e21ee3ee6f51c1d9bbb6 55f518c87f5b25f5423f3562456cf92aad271577 8134e9e5783c2a1cda1df6a88d79cd676836aa1c 8ad98a073d7b8682beb28d6f8050c81545f25537 92921fa8d3e2162d91eb2bc7ceab3f1b7763804c a74c15392e9fdd9b3fc4282c4c2f910bf2f51549 a90484279cb9313ea7c381c239f1c9e214e379cc ad94862218a5a261bb27f26de5f96e4296c164b2 e896e819e4334446873d262d994f84e8f6679ca0 e9e56813c34b27355f52efee781ed71b9d1c2ab6 f2829d9ef5ecb7ec290eed054be7c0d6d900975e
+Build-Ids: 0e872d0c5d2ed8426109e2b09e38c9386559467a 1f0fef63227b6e86617456b77676041e29425620 22e19b4a7bc4f3b4332b51db3c816adead25a7bf 276d764bf8ca75892da7c3738b6d862d4b7adfe6 41e424cf7c9f80f4eb9b411c75a3c4e0dd5a0624 64e2681a887f968e3597532d5e2176faa221d150 6f29780dd9294c9c12976725a79f477c6dfb3ef1 87ae9281897e425857843bc19e787c2b73935348 90e22049fdc8f377206931a34f95df2a911abde7 9a1942125a92390efb42fae26305b8e2f00db4a7 9b8d43e76554677f3d4d93003a46a7b486ea446c aa101c46dba9e6a460fdb1ab109bcdfd58b27167 b005e78c26f4598b21393803e5ef68cec77dbd55 b87ea1802c17dd59aaac6bfc8b334892258eed27 d5ec1041857dd6d9ad182e04c68cf0a10ef06bb9
 
